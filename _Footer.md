@@ -2,7 +2,7 @@ wIKI: Présentation de l'équipe
 
 Jerry CHAN
 
-Langages : Java, python, C++
+Langages : Java, python, C++ (moins bon)
 IDE : Eclipse, Android Studio
 Logiciel : Krita (Dessin numérique), Balsamiq (interface), Trello (gestion de projet)
 
