@@ -12,7 +12,7 @@ Objectif personnels: Mon objectif c'est de faire une application qui me sera uti
 
 Moyens de communication privilégiés: Réunion en présence / Réunion en ligne. Pour poser des questions, c'est plus simple.
 
-Caractéristique ou spécialité pour le travail en équipe : La personne qui travail avec moi a toujours raison. Si la personne me demande de travailler tel ou tel jour, je m'organise pour pouvoir le faire, pareil pour les réunions. Si la personne me communique, je répond immédiatement.
+Caractéristique ou spécialité pour le travail en équipe : La personne qui travail avec moi a toujours raison. Si la personne me demande de travailler tel ou tel jour, je m'organise pour pouvoir le faire, pareil pour les réunions. Si la personne me communique, je réponds immédiatement.
 J'apporte une attention particulière à la communication et je prend soin de communiquer tout ce que je fais dans les moindres détails avec les personnes de mon équipe.
 
 
