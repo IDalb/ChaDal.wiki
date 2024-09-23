@@ -17,6 +17,7 @@ Voici une présentation des membres de l'équipe
 <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Calligrakrita-base.svg" alt="Krita" title="Krita" height="40" />
 <img src="https://balsamiq.com/assets/company/brandassets/smileyface-transparent-1080x1080.png" alt="Balsamiq" title="Balsamiq" height="40" />
 <img src="https://bxp-content-static.prod.public.atl-paas.net/img/favicon.ico" alt="Trello" title="Trello" height="40" />
+<img src="https://skillicons.dev/icons?i=discord" alt="Discord" title="Discord" height="40" />
 
 ## Expérience en développement mobile
 Projet de 2 semaines dans une équipe de 8 pour faire une application mobile pour Android. L'application est un jeu basé sur les maths ayant pour but de faire apprendre les maths de façon ludique. Je m'occupais de tout ce qui concerne la charte graphique (background, mise en page bouton) ainsi que de quelques mini-jeux. La plupart du temps, c'était des tables de multiplication ; si on répondait bon, notre score augmentait. Le tout était codé en Java.
