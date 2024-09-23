@@ -10,8 +10,6 @@ Voici une présentation des membres de l'équipe
 
 # Jerry CHAN
 <img src="https://skillicons.dev/icons?i=java" alt="Java" title="Java" height="40" />
-<img src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" height="40" />
-<img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" height="40" />
 <img src="https://skillicons.dev/icons?i=eclipse" alt="Eclipse" title="Eclipse" height="40" />
 <img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" title="Android Studio" height="40" />
 <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Calligrakrita-base.svg" alt="Krita" title="Krita" height="40" />
@@ -31,12 +29,8 @@ La personne qui travaille avec moi a toujours raison. Si la personne me demande 
 
 # Isaac DALBERTO
 <img src="https://skillicons.dev/icons?i=java" alt="Java" title="Java" height="40" />
-<img src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" height="40" />
-<img src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#" height="40" />
-<img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" height="40" />
 <img src="https://skillicons.dev/icons?i=eclipse" alt="Eclipse" title="Eclipse" height="40" />
 <img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" title="Android Studio" height="40" />
-<img src="https://skillicons.dev/icons?i=tensorflow" alt="Tensorflow" title="Tensorflow" height="40" />
 <img src="https://upload.wikimedia.org/wikipedia/commons/4/45/The_GIMP_icon_-_gnome.svg" alt="GIMP" title="GIMP" height="40" />
 <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Audacity_Logo_nofilter.svg" alt="Audacity" title="Audacity" height="40" />
 <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Microsoft_Office_PowerPoint_%282019%E2%80%93present%29.svg" alt="PowerPoint" title="PowerPoint" height="40" />
