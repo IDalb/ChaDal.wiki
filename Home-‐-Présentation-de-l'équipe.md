@@ -1,11 +1,11 @@
-Bienvenue sur le wiki du projet **ChaDal** !
-
-
 ## Moyens de communication privilégiés
 * **Entre nous :** Serveur *Discord* dédié (discussions textuelles, visioconférences), discussions en présentiel
 * **Avec vous :** Discussions en présentiel, mails ou messages sur *Discord*
 
 ---
+
+Bienvenue sur le wiki du projet **ChaDal** !
+
 Voici une présentation des membres de l'équipe
 
 # Jerry CHAN
