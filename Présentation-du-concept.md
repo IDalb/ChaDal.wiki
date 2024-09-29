@@ -32,9 +32,13 @@ Nous désirons développer une solution au problème de gestion du budget lors d
 ## Public cible (proto-personas)
 
 Nom: Sarah Thompson
+
 Age : 22 
+
 Occupation : Etudiant
+
 Revenu : Boursier
+
 Ville : Chicoutimi
 
 Sarah Thompson, 22 ans, étudiante à Chicoutimi, maîtrise bien la technologie et cherche à respecter un budget serré tout en évitant les coûts imprévus dus aux taxes. Avec des revenus limités et de fortes dépenses, elle oublie souvent de considérer les taxes lors de ses achats. Elle veut économiser pour ses études et préfère préparer ses repas pour éviter de manger à l’extérieur.
@@ -60,9 +64,13 @@ Frustration:
 
 
 Nom: Taylor Kal
+
 Age : 30 
+
 Occupation : Développeur
+
 Revenu : $30K – $40K 
+
 Ville : Montréal
 
 Taylor Kal, 30 ans, est développeuse de logiciels récemment installée à Montréal. Elle cherche à comprendre les prix et taxes alimentaires au Québec pour mieux gérer son budget tout en s’adaptant à sa nouvelle vie. Malgré des compétences technologiques modérées, elle a du mal avec les taxes locales et aimerait une application simple pour l’aider à naviguer ces coûts. Son objectif est de bâtir une stabilité financière tout en découvrant les pratiques locales de consommation.
