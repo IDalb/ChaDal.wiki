@@ -65,6 +65,26 @@ Occupation : Développeur
 Revenu : $30K – $40K 
 Ville : Montréal
 
+Taylor Kal, 30 ans, est développeuse de logiciels récemment installée à Montréal. Elle cherche à comprendre les prix et taxes alimentaires au Québec pour mieux gérer son budget tout en s’adaptant à sa nouvelle vie. Malgré des compétences technologiques modérées, elle a du mal avec les taxes locales et aimerait une application simple pour l’aider à naviguer ces coûts. Son objectif est de bâtir une stabilité financière tout en découvrant les pratiques locales de consommation.
+
+citation: « Je ne parviens pas à prévoir mes dépenses du mois à cause de toute ces taxes ! »
+
+Besoins:
+
+Comprendre les prix et taxes : Taylor a besoin de connaître les prix des produits alimentaires et les taxes spécifiques au Québec pour mieux planifier ses dépenses.
+
+Utiliser une application conviviale : Elle souhaite une application simple qui l'aide à gérer son budget et à clarifier les coûts, y compris les taxes.
+
+Garder un suivi des dépenses:  Taylor a besoin d’une application pour garder un suivi de ses courses pour prévoir les suivantes.
+
+Frustration:
+
+Incompréhension des taxes locales : Taylor est frustrée de ne pas comprendre les taux de taxes et comment ils s'appliquent aux produits qu'elle achète.
+
+Manque d'outils pratiques : Elle a du mal à trouver des outils ou applications qui facilitent la gestion des prix et des taxes et en a marre de sortir sa calculatrice à chaque fois.
+
+Difficulté à s’organiser: Elle a du mal à faire ses comptes  et est incapable de prévoir le prix de ses prochaines courses à cause de son manque d’organisation.
+
 
 ## Flux d'utilisation
 Le flux d'utilisation est représenté ci-dessous.
