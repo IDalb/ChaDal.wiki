@@ -30,7 +30,9 @@ Nous désirons développer une solution au problème de gestion du budget lors d
 * **Bloc-notes** *(physique ou application)* : Comme la calculatrice, cette option est évidente et simple à mettre en place, aussi bien en format physique que numérique. Cependant, contrairement à la calculatrice, il faut faire tous les calculs de tête, ce qui peut être long et compliqué.
 
 ## Public cible (proto-personas)
-> À écrire !
+![image](https://github.com/user-attachments/assets/2a02cacc-820c-4186-a32c-ce383d84ad2e)
+
+
 
 ## Flux d'utilisation
 Le flux d'utilisation est représenté ci-dessous.
