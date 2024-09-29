@@ -41,21 +41,21 @@ Sarah Thompson, 22 ans, étudiante à Chicoutimi, maîtrise bien la technologie 
 
 Citation : « il est dur de prévoir ses dépenses lorsque l’on a aucune idée du prix réel d’un article»
 
-Besoin:
+Besoins:
 
-Respecter un budget strict : Elle a besoin de gérer efficacement ses finances pour éviter de dépasser son budget mensuel.
+* Respecter un budget strict : Elle a besoin de gérer efficacement ses finances pour éviter de dépasser son budget mensuel.
 
-Prendre en compte les taxes : Elle doit mieux anticiper les taxes lors de ses achats pour éviter les coûts imprévus.
+* Prendre en compte les taxes : Elle doit mieux anticiper les taxes lors de ses achats pour éviter les coûts imprévus.
 
-Économiser pour ses études : Elle doit mettre de l'argent de côté pour ses frais de scolarité et d'autres besoins essentiels.
+* Économiser pour ses études : Elle doit mettre de l'argent de côté pour ses frais de scolarité et d'autres besoins essentiels.
 
 Frustration:
 
-Oubli des taxes lors des achats : Elle se sent frustrée de ne pas toujours prendre en compte les taxes, surtout qu’il lui est impossible de savoir quels aliments sont taxés, et à quel prix.
+* Oubli des taxes lors des achats : Elle se sent frustrée de ne pas toujours prendre en compte les taxes, surtout qu’il lui est impossible de savoir quels aliments sont taxés, et à quel prix.
 
-Taxes élevées au Québec : La taxe de vente élevée au Québec ajoute une pression supplémentaire à son budget serré.
+* Taxes élevées au Québec : La taxe de vente élevée au Québec ajoute une pression supplémentaire à son budget serré.
 
-Difficulté à économiser : Elle a du mal à épargner pour ses frais de scolarité et autres dépenses importantes malgré ses efforts.
+* Difficulté à économiser : Elle a du mal à épargner pour ses frais de scolarité et autres dépenses importantes malgré ses efforts.
 
 
 
@@ -71,19 +71,19 @@ citation: « Je ne parviens pas à prévoir mes dépenses du mois à cause de to
 
 Besoins:
 
-Comprendre les prix et taxes : Taylor a besoin de connaître les prix des produits alimentaires et les taxes spécifiques au Québec pour mieux planifier ses dépenses.
+* Comprendre les prix et taxes : Taylor a besoin de connaître les prix des produits alimentaires et les taxes spécifiques au Québec pour mieux planifier ses dépenses.
 
-Utiliser une application conviviale : Elle souhaite une application simple qui l'aide à gérer son budget et à clarifier les coûts, y compris les taxes.
+* Utiliser une application conviviale : Elle souhaite une application simple qui l'aide à gérer son budget et à clarifier les coûts, y compris les taxes.
 
-Garder un suivi des dépenses:  Taylor a besoin d’une application pour garder un suivi de ses courses pour prévoir les suivantes.
+* Garder un suivi des dépenses:  Taylor a besoin d’une application pour garder un suivi de ses courses pour prévoir les suivantes.
 
 Frustration:
 
-Incompréhension des taxes locales : Taylor est frustrée de ne pas comprendre les taux de taxes et comment ils s'appliquent aux produits qu'elle achète.
+* Incompréhension des taxes locales : Taylor est frustrée de ne pas comprendre les taux de taxes et comment ils s'appliquent aux produits qu'elle achète.
 
-Manque d'outils pratiques : Elle a du mal à trouver des outils ou applications qui facilitent la gestion des prix et des taxes et en a marre de sortir sa calculatrice à chaque fois.
+* Manque d'outils pratiques : Elle a du mal à trouver des outils ou applications qui facilitent la gestion des prix et des taxes et en a marre de sortir sa calculatrice à chaque fois.
 
-Difficulté à s’organiser: Elle a du mal à faire ses comptes  et est incapable de prévoir le prix de ses prochaines courses à cause de son manque d’organisation.
+* Difficulté à s’organiser: Elle a du mal à faire ses comptes  et est incapable de prévoir le prix de ses prochaines courses à cause de son manque d’organisation.
 
 
 ## Flux d'utilisation
