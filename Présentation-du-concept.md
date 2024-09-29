@@ -48,5 +48,5 @@ Légende :
 ## Croquis
 > À écrire !
 
-## Prototype fil de fer du chemin idéal
+## Prototype fil de fer
 > À écrire !
