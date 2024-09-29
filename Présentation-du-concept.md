@@ -29,7 +29,7 @@ Nous désirons développer une solution au problème de gestion du budget lors d
 * **Calculatrice** *(physique ou numérique)* : Cette solution est peut-être la plus évidente lorsqu'il s'agit de faire les courses. Elle a l'avantage d'être très simple, portable et accessible (que ce soit l'objet ou l'application, intégrée par défaut dans Android et iOS). Elle permet aussi de faire des conversions de devises (CAD à Euros et inversement). Cependant, parfois, la somme se réinitialise et il faut la retaper. Aussi, il faut entrer les opérateurs ("+", "*") à chaque article, ce qui peut être fastidieux (surtout quand on veut calculer les taxes). Enfin, on n'a aucun historique des courses effectuées.
 * **Bloc-notes** *(physique ou application)* : Comme la calculatrice, cette option est évidente et simple à mettre en place, aussi bien en format physique que numérique. Cependant, contrairement à la calculatrice, il faut faire tous les calculs de tête, ce qui peut être long et compliqué.
 
-## Public cible
+## Public cible (proto-personas)
 > À écrire !
 
 ## Flux d'utilisation
@@ -48,5 +48,5 @@ Légende :
 ## Croquis
 > À écrire !
 
-## Prototype fil de fer
+## Prototype fil de fer du chemin idéal
 > À écrire !
