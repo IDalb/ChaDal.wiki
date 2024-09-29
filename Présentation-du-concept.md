@@ -30,8 +30,40 @@ Nous désirons développer une solution au problème de gestion du budget lors d
 * **Bloc-notes** *(physique ou application)* : Comme la calculatrice, cette option est évidente et simple à mettre en place, aussi bien en format physique que numérique. Cependant, contrairement à la calculatrice, il faut faire tous les calculs de tête, ce qui peut être long et compliqué.
 
 ## Public cible (proto-personas)
-![image](https://github.com/user-attachments/assets/2a02cacc-820c-4186-a32c-ce383d84ad2e)
 
+Nom: Sarah Thompson
+Age : 22 
+Occupation : Etudiant
+Revenu : Boursier
+Ville : Chicoutimi
+
+Sarah Thompson, 22 ans, étudiante à Chicoutimi, maîtrise bien la technologie et cherche à respecter un budget serré tout en évitant les coûts imprévus dus aux taxes. Avec des revenus limités et de fortes dépenses, elle oublie souvent de considérer les taxes lors de ses achats. Elle veut économiser pour ses études et préfère préparer ses repas pour éviter de manger à l’extérieur.
+
+Citation : « il est dur de prévoir ses dépenses lorsque l’on a aucune idée du prix réel d’un article»
+
+Besoin:
+
+Respecter un budget strict : Elle a besoin de gérer efficacement ses finances pour éviter de dépasser son budget mensuel.
+
+Prendre en compte les taxes : Elle doit mieux anticiper les taxes lors de ses achats pour éviter les coûts imprévus.
+
+Économiser pour ses études : Elle doit mettre de l'argent de côté pour ses frais de scolarité et d'autres besoins essentiels.
+
+Frustration:
+
+Oubli des taxes lors des achats : Elle se sent frustrée de ne pas toujours prendre en compte les taxes, surtout qu’il lui est impossible de savoir quels aliments sont taxés, et à quel prix.
+
+Taxes élevées au Québec : La taxe de vente élevée au Québec ajoute une pression supplémentaire à son budget serré.
+
+Difficulté à économiser : Elle a du mal à épargner pour ses frais de scolarité et autres dépenses importantes malgré ses efforts.
+
+
+
+Nom: Taylor Kal
+Age : 30 
+Occupation : Développeur
+Revenu : $30K – $40K 
+Ville : Montréal
 
 
 ## Flux d'utilisation
