@@ -108,12 +108,20 @@ Légende :
 * **Traits oranges / Rectangles arrondis bleus : Chemin idéal *(Happy path)***
 
 ## Croquis
+Voici des croquis que nous avons dessiné pour différents écrans et aspects de notre application. Nous avons commencé par dessiner des croquis sur papier, chacun de son côté, puis nous avons rassemblé nos idées lors d'une visioconférence, ce qui explique que les croquis les plus récents (et les plus ressemblants au [prototype fil de fer](#prototype-fil-de-fer)) soient réalisés sous *Paint*.
+
+### Écran d'accueil - Tableau de bord
 <kbd>
 <img src="https://github.com/user-attachments/assets/2a09c96c-06bc-4318-ae62-f7c8cf05e00e" alt="Croquis de la page d'accueil" height="200"/>
 <img src="https://github.com/user-attachments/assets/932ee5a6-e67b-4dde-8366-f56fe98f1f13" alt="Croquis de la page d'accueil" height="200"/>
 <img src="https://github.com/user-attachments/assets/2ead3b46-6386-46ec-969b-3a312dd4ca21" alt="Croquis de la page d'accueil" height="200"/>
 <img src="https://github.com/user-attachments/assets/4233dd71-0e36-45c8-a43a-c5148c1bc250" alt="Croquis de la page d'accueil" height="200"/>
 </kbd>
+
+Nous avons fait des croquis de la page d'accueil car il s'agit du premier écran que l'utilisateur verra en lançant l'application. Vous voulions donc nous assurer qu'il soit le plus efficace possible. Parmi les idées qui ont émergé de nos croquis, celles que nous avons trouvées particulièrement intéressantes sont :
+* Une barre de navigation avec des onglets en bas de l'écran, pour accéder à la liste des précédentes courses ou à celle des produits enregistrés
+* L'affichage des dernières courses effectuées (environ 2) si l'utilisateur veut rapidement re-vérifier ses précédents achats sans avoir à aller dans un autre onglet pour fouiller dans la liste complète des précédentes courses
+* Un espace clair et important (au moins 40% de l'écran) pour commencer une nouvelle liste de courses dès l'écran d'accueil (au lieu de cacher cette fonctionnalité derrière un bouton) afin d'accélérer cette tâche basique.
 
 <kbd>
 <img src="https://github.com/user-attachments/assets/7aeb0b7d-5686-4b5e-8064-807909e2ce8e" alt="Croquis de la page de composition de la liste de courses" height="200"/>
