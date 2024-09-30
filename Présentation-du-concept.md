@@ -108,8 +108,71 @@ Légende :
 * **Traits oranges / Rectangles arrondis bleus : Chemin idéal *(Happy path)***
 
 ## Croquis
-> À écrire !
+<kbd>
+<img src="https://github.com/user-attachments/assets/2a09c96c-06bc-4318-ae62-f7c8cf05e00e" alt="Croquis de la page d'accueil" height="200"/>
+<img src="https://github.com/user-attachments/assets/932ee5a6-e67b-4dde-8366-f56fe98f1f13" alt="Croquis de la page d'accueil" height="200"/>
+<img src="https://github.com/user-attachments/assets/2ead3b46-6386-46ec-969b-3a312dd4ca21" alt="Croquis de la page d'accueil" height="200"/>
+<img src="https://github.com/user-attachments/assets/4233dd71-0e36-45c8-a43a-c5148c1bc250" alt="Croquis de la page d'accueil" height="200"/>
+</kbd>
+
+<kbd>
+<img src="https://github.com/user-attachments/assets/7aeb0b7d-5686-4b5e-8064-807909e2ce8e" alt="Croquis de la page de composition de la liste de courses" height="200"/>
+<img src="https://github.com/user-attachments/assets/7e136151-57de-424d-8385-ed4d1857c067" alt="Croquis de la page de composition de la liste de courses" height="200"/>
+<img src="https://github.com/user-attachments/assets/252caa28-f158-4794-a7ce-66b9afecf2c9" alt="Croquis de la page de composition de la liste de courses" height="200"/>
+<img src="https://github.com/user-attachments/assets/c75dbe79-5d68-4562-8f2c-39ff40f6ee4a" alt="Croquis de la page de composition de la liste de courses" height="200"/>
+<img src="https://github.com/user-attachments/assets/148b9630-2d4f-4a25-aaf0-750df6f428d6" alt="Croquis de la page de composition de la liste de courses" height="200"/>
+<img src="https://github.com/user-attachments/assets/b2f53ef3-599d-4abf-83de-ea1a6fcddcd4" alt="Croquis de la page de composition de la liste de courses" height="200"/>
+<img src="https://github.com/user-attachments/assets/6a8c3493-a5e1-495d-b754-039107e64c93" alt="Croquis de la page de composition de la liste de courses" height="200"/>
+<img src="https://github.com/user-attachments/assets/948d09f9-27b3-4d5b-a7df-9b7bac3ed002" alt="Croquis de la page de composition de la liste de courses" height="200"/>
+<img src="https://github.com/user-attachments/assets/037caa3c-5da9-4b8a-9935-fa128c2b5f23" alt="Croquis de la page de composition de la liste de courses" height="200"/>
+</kbd>
+
+<kbd>
+<img src="https://github.com/user-attachments/assets/5503af1d-d99b-4fe3-bb9c-8e37b664d6c3" alt="Croquis de la carte représentant un produit dans la page de composition de la liste de courses" height="200"/>
+<img src="https://github.com/user-attachments/assets/857230f2-3d62-41ec-8f30-e701a8c9b26e" alt="Croquis de la carte représentant un produit dans la page de composition de la liste de courses" height="200"/>
+</kbd>
+
+<kbd>
+<img src="https://github.com/user-attachments/assets/51565f28-0ad7-4f22-ad35-95949567537b" alt="Croquis de la page d'ajout d'un article" height="200"/>
+<img src="https://github.com/user-attachments/assets/1b59cc32-e7cc-43d2-a02b-83f30cda771c" alt="Croquis de la page d'ajout d'un article" height="200"/>
+<img src="https://github.com/user-attachments/assets/c0aaeeee-ba78-4c8e-a434-dedf3ae4249a" alt="Croquis de la page d'ajout d'un article" height="200"/>
+</kbd>
+
+<kbd>
+<img src="https://github.com/user-attachments/assets/117c92f9-a29b-435c-a0c4-63d5be8fa017" alt="Croquis de la page de modification d'un article" height="200"/>
+</kbd>
 
 ## Prototype fil de fer
+Voici les différents écrans du prototype fil de fer. Ils suivent le chemin idéal établi dans le [flux d'utilisation](#flux-dutilisation).
 
-Nouvel article
+<kbd>
+<img src="https://github.com/user-attachments/assets/5a67f7b1-20ee-474c-99fa-5c6cd9c03a1e" alt="Écran d'accueil" width="200"/>
+<img src="https://github.com/user-attachments/assets/20575201-c99a-4b09-9aa8-7baccf5dd619" alt="Écran de composition des courses" width="200"/>
+</kbd>
+
+
+L'utilisateur est accueilli sur l'écran d'accueil, dans l'onglet "Tableau de bord". Il peut y consulter les deux dernières courses achevées ou même toutes les courses passées s'il appuie sur l'onglet "Anciennes listes". En appuyant sur "Produits", il peut voir et modifier les produits enregistrés au fur et à mesure de ses courses.
+
+Le plus important néanmoins est la section "Nouvelle liste", depuis laquelle l'utilisateur peut commencer une nouvelle liste de course. Il peut au préalable sélectionner un budget ou pas.
+
+Il arrive ensuite sur le second écran, l'écran de composition de la liste de courses. Sur cet écran, il peut voir les articles qu'il a déjà mis dans son panier ainsi que son total actuel. Une barre de progression indique la part du budget initial dépensée.
+
+<kbd>
+<img src="https://github.com/user-attachments/assets/964852e8-d246-4f85-a18c-2e2a517b2cbd" alt="Écran de scan" width="200"/>
+<img src="https://github.com/user-attachments/assets/06da63ab-8d7d-4b14-9691-5dad45e671aa" alt="Écran d'ajout d'un nouvel article" width="200"/>
+</kbd>
+
+
+Dans l'écran de composition de la liste, en appuyant sur le bouton flottant "+", l'utilisateur arrive sur un troisième écran, depuis lequel il peut scanner le code-barres d'un produit. Une fois le code-barres scanné, il y a 2 situations : 
+* Le code-barres n'a jamais été scanné auparavant : l'utilisateur est alors invité à renseigner un prix et une catégorie pour le produit sur un quatrième écran. Il peut également renseigner un nom et une image, bien que ce ne soit pas obligatoire. Une fois renseigné, le produit part dans le panier et l'utilisateur revient sur l'écran de composition de la liste de courses.
+* Le code-barres a déjà été scanné auparavant : comme le prix et la catégorie ont déjà été renseignés l'article va directement dans le panier et l'utilisateur revient sur l'écran de composition de la liste de courses.
+Si le produit n'a pas de code-barres (fruits/légumes, vrac...), l'utilisateur peut appuyer sur le bouton "Pas de code-barres" et entrer un prix et une catégorie pour le produit. Cependant, ces données ne seront pas sauvegardées, car il n'y a pas de code-barres associé.
+
+<kbd>
+<img src="https://github.com/user-attachments/assets/70ed3b75-a73c-480e-8d03-4c5b82d8d6f3" alt="Écran de fin des courses" width="200"/>
+<img src="https://github.com/user-attachments/assets/6e8d2327-fc93-4001-a869-adc4db6718e6" alt="Écran de modification d'un article" width="200"/>
+</kbd>
+
+Dans l'écran de composition de la liste, si l'utilisateur appuie sur "Finir les courses", il arrive sur un dernier écran depuis lequel il peut renseigner un nom pour la liste de courses afin de la retrouver plus tard. En cliquant sur "Terminer", il revient sur le tableau de bord.
+
+A tout moment lors de ses courses, l'utilisateur peut modifier les informations liées à un produit en appuyant dessus. Ce dernier écran n'est à priori pas dans le chemin idéal puisque dans le cas d'une utilisation parfaite, l'utilisateur renseignerait toutes les données correctement et n'aurait pas besoin de les modifier. Cependant, en pratique, l'utilisateur utilisera beaucoup cet écran. C'est pour ça que nous en avons quand même fait un prototype fil de fer.
