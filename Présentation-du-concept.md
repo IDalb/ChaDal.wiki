@@ -78,8 +78,8 @@ Taylor Kal, 30 ans, est développeuse de logiciels récemment installée à Mont
 
 ### Harold Evans
 67 ans  
-Résidence : Gatineau
-Retraité 
+Résidence : Gatineau  
+Retraité  
 Revenu : 90k
 
 *« Je veux gérer mon budget sans me retrouver avec des frais inattendus à cause des taxes. Avec un revenu fixe, et il me faut des outils simples pour m'en sortir. »*
