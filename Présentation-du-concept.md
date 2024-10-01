@@ -76,6 +76,29 @@ Taylor Kal, 30 ans, est développeuse de logiciels récemment installée à Mont
 * Manque d'outils pratiques : Elle a du mal à trouver des outils ou applications qui facilitent la gestion des prix et des taxes et en a marre de sortir sa calculatrice à chaque fois.
 * Difficulté à s’organiser : Elle a du mal à faire ses comptes  et est incapable de prévoir le prix de ses prochaines courses à cause de son manque d’organisation.
 
+### Harold Evans
+67 ans  
+Résidence : Gatineau
+Retraité 
+Revenu : 90k
+
+*« Je veux gérer mon budget sans me retrouver avec des frais inattendus à cause des taxes. Avec un revenu fixe, et il me faut des outils simples pour m'en sortir. »*
+
+Harold Evans, 67 ans, est un ingénieur à la retraite vivant à Gatineau, QC. Avec un niveau de compétence technologique faible à modéré, il cherche à gérer son revenu fixe de retraite tout en évitant les surprises liées aux taxes spécifiques du Québec lorsqu'il fait ses courses. Il a parfois du mal à naviguer dans les applications ou à comprendre les outils financiers complexes, et a besoin de solutions simples et claires pour maintenir son indépendance financière et trouver les meilleures offres lors de ses achats.
+
+**Besoins**
+
+* Gérer un revenu fixe : Harold a besoin de surveiller attentivement ses dépenses pour rester dans les limites de son revenu de retraite.
+* Éviter les surprises fiscales : Il veut comprendre les taxes spécifiques au Québec pour ne pas être pris au dépourvu à la caisse.
+* Fonctionnalités claires : Il a besoin d'une application simple, avec des fonctionnalités claires, pour gérer son budget et les taxes.
+
+**Frustrations**
+
+* Difficulté avec la technologie : Harold trouve difficile de naviguer dans les applications ou d'utiliser des technologies complexes.
+* Compréhension des taxes : Il se sent souvent confus par la structure fiscale du Québec, ce qui rend difficile la prévision des coûts.
+* Recherche de bonnes affaires : Il est frustré lorsqu'il ne parvient pas à obtenir les meilleurs prix ou à bien gérer ses achats avec son revenu limité.
+
+
 
 ## Flux d'utilisation
 Le flux d'utilisation est représenté ci-dessous.
