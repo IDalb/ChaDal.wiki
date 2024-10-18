@@ -1,8 +1,8 @@
-# Spécifications de l'application :
+# Spécifications de l'application
 - **SDK minimum :** 21 (Android 5.0)
 - **SDK cible :** 34 (Android 14)
 
-# Testé sur :
+# Testé sur
 - Type d'appareil (physique, émulateur)
 - Version d'Android
 - Taille de l'écran
