@@ -1,6 +1,6 @@
 # Spécifications de l'application :
-- **API minimale :** Androïd x.x
-- **API recommandée :** Androïd x.x
+- **SDK minimum :** 21 (Android 5.0)
+- **SDK cible :** 34 (Android 14)
 
 # Testé sur :
 - Type d'appareil (physique, émulateur)
