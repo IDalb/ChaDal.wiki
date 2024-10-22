@@ -3,9 +3,9 @@
 - **SDK cible :** 34 (Android 14)
 
 # Testé sur
-- Type d'appareil (physique, émulateur)
-- Version d'Android
-- Taille de l'écran
+## **Émulateur de Pixel 8a**
+- API 35
+- Taille de l'écran : 6.1" (1080*2400px)
 
 # Modifications (par rapport au prototype)
 - 
@@ -13,29 +13,47 @@
 # Rapport d'avancement
 
 ## Tâches réalisées
-- [x] *Aucune*
+> Comme il s'agit de la version Alpha, toutes les tâches mentionnées ici ne sont testées qu'on termes d'apparence et de navigation, et pas en termes de fonctionnalité (sauf mention contraire)
+
+- **Écran d'accueil** *(Jerry)*
+  - [x] Barre de navigation
+  - [x] Zone "Nouvelle liste de courses"
+  - [x] Bouton "Afficher plus"
+- **Écran de composition de la liste de courses** *(Isaac)*
+  - [x] Bouton "Ajouter un article"
+  - [x] Cartes - Article de la liste
+  - [x] Total
+  - [x] Barre de progression (budget)
+  - [x] Bouton "Finir la liste de courses"
+- **Écran de scan** *(Isaac)*
+  - [x] Demande de l'autorisation d'accès à la caméra
+  - [x] Aperçu de la caméra
+  - [x] Récupération du numéro du code-barres
+  - [x] Bouton "Pas de code-barres"
+  - [x] Bouton "Retour" ?
+- **Écran d'ajout d'un article** *(Jerry)*
+  - [x] Champ "Prix"
+  - [x] Liste déroulante "Catégorie"
+  - [x] Champ de texte "Nom"
+  - [x] Champ "Ajouter une image"
+- **Écran de finalisation de la liste de courses** *(Isaac)*
+  - [x] Affichage du résumé des informations
+  - [x] Champ "Nom de la liste"
+  - [x] Retour au menu
 
 ## Tâches restantes
-- [ ] Écran d'accueil **- Jerry**
-  - [ ] Barre de navigation
-  - [ ] Zone "Nouvelle liste de courses"
-  - [ ] Bouton "Afficher plus"
-  - [ ] Cartes - Dernières courses
-- [ ] Écran de composition de la liste de courses **- Isaac**
-  - [ ] Bouton "Ajouter un article"
-  - [ ] Cartes - Article de la liste
-  - [ ] Total
-  - [ ] Barre de progression (budget)
-  - [ ] Bouton "Finir la liste de courses"
-- [ ] Écran de scan (même sans la fonctionnalité) **- Isaac**
-  - [ ] Bouton "Pas de code-barres"
-  - [ ] Bouton "Retour" ?
-- [ ] Écran d'ajout d'un article **- Jerry**
-  - [ ] Champ "Prix"
-  - [ ] Liste déroulante "Catégorie"
-  - [ ] Champ de texte "Nom"
-  - [ ] Champ "Ajouter une image" et aperçu une fois l'image chargée
-- [ ] Écran de finalisation de la liste de courses **- Isaac**
-  - [ ] Affichage du résumé des informations  
-  - [ ] Champ "Nom de la liste"
-  - [ ] Retour au menu
+- **Écran d'accueil**
+  - [ ] Navigation dans les menus
+  - [ ] Cartes (éléments de la liste) - Dernières courses
+- **Écran de composition de la liste de courses**
+  - [ ] Bouton de retour au menu + confirmation
+  - [ ] Modification d'un article
+  - [ ] Suppression d'un article
+- **Écran d'ajout d'un article**
+  - [ ] Aperçu une fois l'image chargée
+- **Écran "Anciennes listes"**
+- **Écran "Produits enregistrés"**
+- **À l'échelle de l'application**
+  - [ ] Transfert des données entre les écrans
+  - [ ] Adaptation des éléments d'interface (textes etc.) aux données (ex: nombre d'articles, prix)
+  - [ ] Toutes les fonctionnalités de calcul de taxes, catégories...
