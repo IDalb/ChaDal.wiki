@@ -56,5 +56,5 @@
 - **À l'échelle de l'application**
   - [ ] Transfert des données entre les écrans
   - [ ] Adaptation des éléments d'interface (textes etc.) aux données (ex: nombre d'articles, prix)
-  - [ ] Contraintes de validation dans les formulaire en fonction des données
+  - [ ] Contraintes de validation dans les formulaires en fonction des données
   - [ ] Toutes les fonctionnalités de calcul de taxes, catégories...
