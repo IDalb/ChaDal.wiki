@@ -63,10 +63,17 @@
 
 ## Scénario et questions
 ### Scénario
-> Voici ici le scénario.
+Notre application est à but utilitaire. Nous souhaitons donc principalement tester la facilité et la rapidité d'utilisation de l'application lors des courses (succession d'ajouts d'articles).
+
+Lors des tests, nous viendrons avec 3 à 5 articles à scanner. Leur catégorie peut varier, et un des articles n'a volontairement pas de code-barres. Nous fournirons une étiquette pour chaque produit (comme en magasin) à partir de laquelle le testeur pourra renseigner le prix dans l'application.  
+Nous accueillerons les testeurs et leur proposerons les 2 scénarios suivants :
+
+> Vous entrez dans un magasin pour faire de petites courses. Vous avez un budget de 30 CAD. Avant de scanner un premier article, vous lancez l'application et paramétrez ce budget. Puis, scannez chaque article à votre rythme. Vous pouvez remplir des informations facultatives pour mieux vous y retrouver plus tard. Une fois terminé, n'oubliez pas de sauvegarder la liste pour garder une trace de ces achats à l'avenir.
+
+> Vous revenez faire des courses. Vous savez ce que vous voulez et vous êtes pressés. Refaites les mêmes courses (en scannant tous les articles puis en sauvegardant la liste) le plus vite possible.
 
 ### Questions
-Notre application est à but utilitaire. Nos questions s'axent donc essentiellement sur la facilité d'utilisation et l'utilité de notre application.
+Dans le même esprit que celui du scénario, nos questions s'axent essentiellement sur la facilité d'utilisation et l'utilité de notre application.
 
 - Votre expérience avec l'application (en général) était-elle agréable ? Pourquoi ?
 - Sur une échelle de 1 (très mauvaise) à 5 (très bonne), comment jugez-vous la navigation dans l'application ?
