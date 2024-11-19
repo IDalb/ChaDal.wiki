@@ -72,10 +72,12 @@ Nous accueillerons les testeurs et leur proposerons les 2 scénarios suivants :
 
 > Vous revenez faire des courses. Vous savez ce que vous voulez et vous êtes pressés. Refaites les mêmes courses (en scannant tous les articles puis en sauvegardant la liste) le plus vite possible.
 
+Pendant les tests, nous prendrons garde au temps mis par le testeur pour finir ses courses ainsi qu'au nombre de fois où le testeur se serait senti perdu, hésitant, ou aurait commis des détours inutiles dans le chemin d'utilisation de l'application.
+
 ### Questions
 Dans le même esprit que celui du scénario, nos questions s'axent essentiellement sur la facilité d'utilisation et l'utilité de notre application.
 
-- Votre expérience avec l'application (en général) était-elle agréable ? Pourquoi ?
+- Votre expérience avec l'application (les courses en général) était-elle agréable ? Pourquoi ?
 - Sur une échelle de 1 (très mauvaise) à 5 (très bonne), comment jugez-vous la navigation dans l'application ?
 - Sur une échelle de 1 (inutile) à 5 (très utile), comment évaluez-vous l'utilité de l'application (pour comprendre les taxes gérer son budget...) ?
 - Y a-t-il une fonctionnalité qui vous a manqué / que vous auriez trouvé intéressant d'avoir lors de votre utilisation ?
