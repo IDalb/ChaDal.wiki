@@ -40,4 +40,7 @@
   - [ ] Animations et transitions
   - [ ] Ajouter une icône personnalisée à l'application
 
-# Résultats des tests d'utilisabilité
+Idée supplémentaire (hypothèse) : Intégrer de l'IA pour reconnaître un produit et remplir ses caractéristiques (catégorie, nom etc.)
+
+# Tests d'utilisabilité
+
